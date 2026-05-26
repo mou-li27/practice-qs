@@ -1,0 +1,16 @@
+arr=[]
+n=int(input("enter range"))
+for i in range(n):
+    arr.append(int(input("enter nos")))
+t=int(input("enter target"))
+max_len=0
+s=0
+for i in range(n):
+    for j in range(i,n):
+            s+=arr[j]
+            if s==t:
+               sub_len=j-i
+               if sub_len>max_len:
+                    max_len= sub_len
+print(max_len)
+    

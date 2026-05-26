@@ -1,0 +1,16 @@
+arr = [10, 20, 30, 40, 50]
+
+maximum = arr[0]
+minimum = arr[0]
+total = 0
+
+for num in arr:
+    total += num
+    if num > maximum:
+        maximum = num
+    if num < minimum:
+        minimum = num
+
+average = (total - maximum - minimum) / (len(arr) - 2)
+
+print("Average excluding max and min:", average)

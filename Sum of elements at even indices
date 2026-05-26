@@ -1,0 +1,8 @@
+arr = [10, 20, 30, 40, 50]
+sum_even_index = 0
+
+for i in range(len(arr)):
+    if i % 2 == 0:
+        sum_even_index += arr[i]
+
+print("Sum of elements at even indices:", sum_even_index)

@@ -1,0 +1,12 @@
+def natural(n):
+    if n==0:
+        return 0
+    else:
+        s= n+ natural(n-1)
+    return s 
+    
+m=int(input("enter range"))
+r=natural(m)
+print(r)
+
+    

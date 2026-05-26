@@ -1,0 +1,10 @@
+arr = [10, 20, 30, 40]
+b=[]
+for i in range(len(arr)-1, -1, -1):
+    b.append(arr[i])
+for j in range(0, len(arr)):
+    arr[j]=b[j]
+
+
+
+print("Reversed array:", arr)
