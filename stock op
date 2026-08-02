@@ -1,0 +1,10 @@
+def stock(arr):
+    min_a = arr[0]
+    profit = 0
+
+    for i in range(len(arr)):
+        min_a = min(min_a, arr[i])      # update cheapest buy price
+        sell = arr[i] - min_a           # profit if sold today
+        profit = max(profit, sell)
+
+    return profit
